@@ -1,5 +1,5 @@
-#include"7.4insert_edge.cpp"
-#include"7.2graph_form.cpp"
+#include"7.1graph.h"
+#include<cstdio>
 void read_graph(graph * g, bool dir) //функция, считывающая граф из файла
 {
     int m; //количество рёбер

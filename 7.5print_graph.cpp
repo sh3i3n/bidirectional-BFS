@@ -1,3 +1,5 @@
+#include"7.1graph.h"
+#include<cstdio>
 void print_graph(graph *g) //функция вывода графа
 {
     edgenode *p; //временный указатель на ребро, нужен для прохождения по списку рёбер

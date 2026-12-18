@@ -1,6 +1,4 @@
-#include<iostream>
-#include<cstdlib>
-using namespace std;
+#pragma once
 constexpr int MAXV = 100;
 struct edgenode
 {
@@ -16,5 +14,7 @@ struct graph
     int nedges; //кол-во ребер графа
     bool directed; //маркер ориентированности графа
 };
-#include"7.3graph_read.cpp"
-#include"7.5print_graph.cpp"
+void initialize_graph(graph* g, bool dir);
+void read_graph(graph* g, bool dir);
+void insert_edge(graph* g, int x, int y, bool dir);
+void print_graph(graph* g);

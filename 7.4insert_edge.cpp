@@ -1,3 +1,4 @@
+#include"7.1graph.h"
 void insert_edge(graph * g, int x, int y, bool dir)
 {
     edgenode *p = new edgenode{}; //создаём новое ребро

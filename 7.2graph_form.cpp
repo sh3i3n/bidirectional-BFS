@@ -1,3 +1,4 @@
+#include"7.1graph.h"
 void initialize_graph(graph * g, bool dir)
 {
     g->nvertices = 0; //обнуляем вершины
